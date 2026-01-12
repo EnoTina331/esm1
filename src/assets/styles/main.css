@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import './catalog.css';
+@import './ai-search.css';
+@import './navigation.css';
+@import './add-software.css';
+@import './edit-software.css';
+@import './home.css';
+@import './privacy.css';
+@import './registration.css';
+@import './cart.css';
+@import './devsoft.css';
+@import './profile.css';
+@import './detail.css';
+@import './adminpanel.css';
+
+:root {
+  --bg-dark: #0f162a;
+  --bg-darker: #0f172a;
+  --accent: #2563eb;
+  --accent-light: #3b82f6;
+  --accent-soft: #1d4ed8;
+  --text-main: #e5e7eb;
+  --text-muted: #9ca3af;
+  --border-color: rgba(148, 163, 184, 0.35);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.3);
+  --shadow-md: 0 12px 24px rgba(15, 23, 42, 0.5);
+  --transition: 0.15s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--bg-dark);
+  color: var(--text-main);
+  font-family: "Fira Sans", sans-serif;
+  min-height: 100vh;
+  width: 100%;
+}
+
+#app,
+#root {
+  background: var(--bg-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.auth-wrapper {
+  flex: 1;
+  background: var(--bg-dark);
+  margin-top: 70px;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  padding: 0;
+}
+
+.auth-inner {
+  background: transparent;
+  padding: 40px 55px 45px 55px;
+  transition: all var(--transition);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-light {
+  background-color: rgba(15, 23, 42, 0.95);
+  box-shadow: 0px 14px 80px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.auth-wrapper .form-control {
+  background: rgba(9, 16, 31, 0.8);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  transition: all var(--transition);
+}
+
+.auth-wrapper .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+.auth-wrapper .form-control:focus {
+  border-color: var(--accent-light);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  background: rgba(9, 16, 31, 0.95);
+  outline: none;
+}
+
+.auth-wrapper h3 {
+  text-align: center;
+  margin: 0;
+  line-height: 1;
+  padding-bottom: 20px;
+  color: var(--text-main);
+}
+
+.custom-control-label {
+  font-weight: 400;
+  color: var(--text-main);
+}
+
+.forgot-password,
+.forgot-password a {
+  text-align: right;
+  font-size: 13px;
+  padding-top: 10px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.forgot-password a {
+  color: var(--accent-light);
+  transition: color var(--transition);
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.5);
+  border-radius: 5px;
+  transition: background var(--transition);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-light);
+}
+
+@media (max-width: 768px) {
+  .auth-inner {
+    padding: 30px 20px;
+  }
+
+  .auth-wrapper {
+    margin-top: 70px;
+  }
+}
